@@ -5,3 +5,4 @@ venv/
 .env
 database/postgres.sql
 *.sql.gz
+.env
