@@ -1,0 +1,6 @@
+configuration,query_count,index_count,storage_mb,execution_time_ms,plan_cost
+Initial - Baseline,10,0,0,38.83,13975.369999999999
+Initial - Recommended,10,6,4.625,0.357,970.7299999999998
+Changed - Baseline,10,0,0,27.191,9655.029999999999
+Changed - Old Indexes,10,6,4.625,26.828,9655.029999999999
+Changed - Adapted Indexes,10,3,0.7265625,10.508000000000001,4988.38
